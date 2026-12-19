@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — Ading Alganes</title>
+    <meta name="description" content="Get in touch with Clarisse "Ading" Alganes.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <nav class="nav wrap" aria-label="Main">
+            <a href="index.html" class="brand">Ading<span>.</span></a>
+            <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">Menu</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main" class="wrap">
+
+        <section class="about-intro">
+            <h1>Get in touch</h1>
+            <p>Have feedback on my work, or want to work on something together? Send me a message.</p>
+        </section>
+
+        <section class="section contact-grid">
+            <form class="panel contact-form" id="contactForm">
+                <h2 class="sr-title" style="font-size:1.5rem;margin-bottom:1.25rem">Write me a message</h2>
+                <div class="field">
+                    <label for="name">Your name</label>
+                    <input type="text" id="name" name="name" autocomplete="name" required>
+                </div>
+                <div class="field">
+                    <label for="email">Your email</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+                </div>
+                <div class="field">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+                <div class="field">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="6" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Open in my email app</button>
+                <p class="form-note">This opens your email app with your message filled in, ready to send.</p>
+            </form>
+
+            <ul class="panel contact-list">
+                <li><span class="label">Email</span><a href="mailto:victoriousdog@gmail.com">victoriousdog@gmail.com</a></li>
+                <li><span class="label">Phone</span><a href="tel:+639695022508">+63 969 502 2508</a></li>
+                <li><span class="label">Location</span><strong>Caloocan City, Philippines</strong></li>
+                <li>
+                    <span class="label">Elsewhere</span>
+                    <ul class="socials">
+                        <li><a class="btn" href="https://www.linkedin.com/in/deng-tots-a0a1562b9/" target="_blank" rel="noopener">LinkedIn</a></li>
+                        <li><a class="btn" href="https://github.com/zeirin" target="_blank" rel="noopener">GitHub</a></li>
+                        <li><a class="btn" href="https://www.facebook.com/ading.alganes.7/" target="_blank" rel="noopener">Facebook</a></li>
+                        <li><a class="btn" href="https://www.instagram.com/zeirinnn/" target="_blank" rel="noopener">Instagram</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <span>&copy; <span id="year">2026</span> Clarisse Alganes</span>
+            <span><a href="https://github.com/zeirin" target="_blank" rel="noopener">GitHub</a> &nbsp;/&nbsp; <a href="contact.html">Contact</a></span>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
